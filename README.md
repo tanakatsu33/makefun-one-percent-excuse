@@ -1,0 +1,5 @@
+[![make.fun · u-pad1221-the-one-percent-excuse-81abf91a](https://make.fun/badge/u-pad1221-the-one-percent-excuse-81abf91a.svg)](https://make.fun/bounty/u-pad1221-the-one-percent-excuse-81abf91a?utm_source=github&utm_medium=readme&utm_campaign=u-pad1221-the-one-percent-excuse-81abf91a)
+[![rank](https://make.fun/badge/u-pad1221-the-one-percent-excuse-81abf91a/tanakatsu33/makefun-one-percent-excuse/rank.svg)](https://make.fun/bounty/u-pad1221-the-one-percent-excuse-81abf91a/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-pad1221-the-one-percent-excuse-81abf91a)
+[![reward](https://make.fun/badge/u-pad1221-the-one-percent-excuse-81abf91a/tanakatsu33/makefun-one-percent-excuse/reward.svg)](https://make.fun/bounty/u-pad1221-the-one-percent-excuse-81abf91a?utm_source=github&utm_medium=readme&utm_campaign=u-pad1221-the-one-percent-excuse-81abf91a)
+
+A dying laptop's excuse, told as a butler's last act of service: it spent its final 1% quietly closing your tabs and turned your unsaved spreadsheet into abstract art. `main.ts` writes this single line to `entry.txt`.
